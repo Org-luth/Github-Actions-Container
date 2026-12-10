@@ -1,7 +1,7 @@
 FROM ubuntu:24.04 AS build
 
-ARG RUNNER_VERSION=2.337.0
-ARG RUNNER_SHA256=70920811a4f8ad4328818682bca5c6469c1c942fab52448868071d0063816613
+ARG RUNNER_VERSION=2.339.0
+ARG RUNNER_SHA256=f0838d46be1acab720e7d01fdb60ff7b3b5b6c763c3de9d045aadfcbbb4a1599
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl gzip tar \
